@@ -5,6 +5,7 @@ set -euo pipefail
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cache_file="src/data/substack-posts.json"
 
+echo ""
 echo Latest tile before sync: `cat src/data/substack-posts.json | jq ".[0].title"`
 
 cd "$repo_root"
@@ -28,6 +29,8 @@ if git diff --quiet -- "$cache_file"; then
   exit 0
 fi
 
+
+echo ""
 echo Latest tile after sync: `cat src/data/substack-posts.json | jq ".[0].title"`
 
 npm test
