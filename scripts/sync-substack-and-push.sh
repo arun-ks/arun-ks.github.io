@@ -4,6 +4,10 @@ set -euo pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cache_file="src/data/substack-posts.json"
+# Keep scheduled content refreshes attributed to the GitHub profile, regardless of
+# the Git identity configured globally on this Windows/Cygwin installation.
+github_commit_name="arun-ks"
+github_commit_email="5348367+arun-ks@users.noreply.github.com"
 
 echo ""
 echo Latest tile before sync: `cat src/data/substack-posts.json | jq ".[0].title"`
@@ -35,6 +39,8 @@ echo Latest tile after sync: `cat src/data/substack-posts.json | jq ".[0].title"
 
 npm test
 git add -- "$cache_file"
-git commit -m "Refresh Substack article cache"
+echo "Committing as ${github_commit_name} <${github_commit_email}>"
+git -c user.name="$github_commit_name" -c user.email="$github_commit_email" \
+  commit -m "Refresh Substack article cache"
 git push origin main
 
