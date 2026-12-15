@@ -1,5 +1,11 @@
 [
   {
+    "title": "Internet reads the clickbait headline, nobody reads the research paper",
+    "excerpt": "A look into how a lab report on cryptography fueled crash of Bitcoin & what it indicates about future scares about technical discoveries.",
+    "href": "https://arunk5.substack.com/p/internet-reads-the-clickbait-headline",
+    "image": "https://substackcdn.com/image/fetch/$s_!j_ro!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcebc90e7-eccc-4cbc-885a-504bf36cf1a7_1344x756.jpeg"
+  },
+  {
     "title": "Humans inherit Artificial Intelligence Biases",
     "excerpt": "You read that right. Humans making AI biased is old news.",
     "href": "https://arunk5.substack.com/p/humans-inherit-artificial-intelligence",
@@ -22,11 +28,5 @@
     "excerpt": "How AI regulators can avoid regulatory capture & continue to work in interest of the public",
     "href": "https://arunk5.substack.com/p/before-regulating-ai-think-of-how",
     "image": "https://substackcdn.com/image/fetch/$s_!3bgi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97ec54b2-17e6-420d-b297-e2e16008bbda_1408x768.jpeg"
-  },
-  {
-    "title": "Taking AI for a morning walk",
-    "excerpt": "A furry Alaskan Malamute in Malaysian neighbourhood made me reflect on our relationship with AI & data-centers.",
-    "href": "https://arunk5.substack.com/p/taking-ai-for-a-morning-walk",
-    "image": "https://substackcdn.com/image/fetch/$s_!IeDY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d39cf52-b918-43ca-9264-253b829a5878_1408x768.jpeg"
   }
 ]
